@@ -1,0 +1,45 @@
+.workflow-diagram {
+  flex: 1;
+  height: 100%;
+  min-height: 400px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  position: relative;
+}
+
+.workflow-diagram .react-flow__renderer {
+  background: transparent;
+}
+
+.workflow-diagram .react-flow__edge-path {
+  stroke: var(--color-edge) !important;
+}
+
+/* Controls styling */
+.diagram-controls {
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2) !important;
+  overflow: hidden;
+}
+
+.diagram-controls button {
+  background: var(--color-surface) !important;
+  border-bottom: 1px solid var(--color-border) !important;
+  color: var(--color-text-secondary) !important;
+  width: 28px !important;
+  height: 28px !important;
+  padding: 4px !important;
+}
+
+.diagram-controls button:hover {
+  background: var(--color-surface-hover) !important;
+  color: var(--color-text-primary) !important;
+}
+
+.diagram-controls button svg {
+  fill: currentColor !important;
+}
